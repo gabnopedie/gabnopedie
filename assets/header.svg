@@ -28,14 +28,13 @@
       .sub { font-size: 33px; font-weight: 500; fill: #6B4A3E; }
       .bar { font-size: 22px; font-weight: 500; fill: #6B4A3E; opacity: .75; }
       .line { font-size: 34px; font-weight: 600; fill: #8A5A12; opacity: 0; }
-      .l1 { animation: show 9s infinite 0s; }
-      .l2 { animation: show 9s infinite 3s; }
-      .l3 { animation: show 9s infinite 6s; }
+      .l1 { animation: show 8s infinite 0s; }
+      .l2 { animation: show 8s infinite 4s; }
       @keyframes show {
         0% { opacity: 0; transform: translateY(8px); }
-        5% { opacity: 1; transform: translateY(0); }
-        30% { opacity: 1; transform: translateY(0); }
-        35% { opacity: 0; transform: translateY(-8px); }
+        6% { opacity: 1; transform: translateY(0); }
+        44% { opacity: 1; transform: translateY(0); }
+        50% { opacity: 0; transform: translateY(-8px); }
         100% { opacity: 0; }
       }
       .orb { animation: float 12s ease-in-out infinite alternate; }
@@ -58,16 +57,15 @@
     <circle cx="72" cy="67" r="10" fill="#FF5F57"/>
     <circle cx="104" cy="67" r="10" fill="#FEBC2E"/>
     <circle cx="136" cy="67" r="10" fill="#28C840"/>
-    <text x="450" y="75" text-anchor="middle" class="t bar">gabnopedie — ~/sobre-mim</text>
+    <text x="450" y="75" text-anchor="middle" class="t bar">gabriel leonardo — ~/sobre-mim</text>
 
-    <text x="80" y="215" class="t name">gabriel leonardo</text>
+    <text x="80" y="215" class="t name">gabnopedie</text>
     <text x="84" y="270" class="t sub">sistemas de informação</text>
     <text x="84" y="312" class="t sub">desenvolvimento web · ui/ux</text>
 
     <g transform="translate(84,385)">
-      <text class="t line l1">bem-vindo ao meu github</text>
-      <text class="t line l2">programação + música + educação</text>
-      <text class="t line l3">design de interfaces e front-end</text>
+      <text class="t line l1">programação + música + educação</text>
+      <text class="t line l2">design de interfaces e front-end</text>
     </g>
   </g>
 </svg>
