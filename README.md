@@ -1,4 +1,4 @@
-<img src="./assets/header.svg" width="100%" alt="gabriel leonardo"/>
+<img src="./assets/header.svg" width="100%" alt="gabnopedie"/>
 
 <div align="center">
 
@@ -33,8 +33,9 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gabnopedie&custom_title=minhas%20estat%C3%ADsticas&show_icons=true&locale=pt-br&hide_border=true&border_radius=16&bg_color=35,FBF3E4,F6D9A1&title_color=4A2A2E&text_color=2F2A29&icon_color=C9841F" alt="estatísticas"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabnopedie&custom_title=linguagens%20mais%20usadas&layout=compact&locale=pt-br&hide_border=true&border_radius=16&bg_color=35,FBF3E4,F6D9A1&title_color=4A2A2E&text_color=2F2A29" alt="linguagens"/>
+<img src="https://github-readme-stats.vercel.app/api?username=gabnopedie&custom_title=minhas%20estat%C3%ADsticas&show_icons=true&include_all_commits=true&locale=pt-br&hide_border=true&border_radius=16&bg_color=35,FBF3E4,F6D9A1&title_color=4A2A2E&text_color=2F2A29&icon_color=C9841F" alt="estatísticas"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabnopedie&custom_title=linguagens%20mais%20usadas&layout=compact&locale=pt-br&hide_border=true&border_radius=16&card_width=495&bg_color=35,FBF3E4,F6D9A1&title_color=4A2A2E&text_color=2F2A29" alt="linguagens"/>
 
 </div>
 
