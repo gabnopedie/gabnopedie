@@ -44,4 +44,4 @@
 - 🎹 **[clavier](https://github.com/gabnopedie/clavier)**: classificação de partituras por nível de dificuldade (tcc)
 - 🎲 **[aluguel de jogos de tabuleiro](https://github.com/gabnopedie/APIWeb_UFCI-RJ-FrontEnd)**: front-end em next.js (programação web)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:F6D9A1,50:EDB04E,100:C9841F" width="100%" alt=""/>
+<img src="./assets/footer.svg" width="100%" alt="gabnopedie · rio de janeiro"/>
